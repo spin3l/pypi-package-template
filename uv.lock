@@ -123,7 +123,7 @@ wheels = [
 ]
 
 [[package]]
-name = "pypi-project-template"
+name = "pypi-package-template"
 version = "0.1.0"
 source = { editable = "." }
 
