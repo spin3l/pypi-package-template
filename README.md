@@ -1,6 +1,6 @@
-# PyPI project template
+# PyPI package template
 
-This is a template to fasten the github repository creation of a PyPI project.
+This is a template to fasten the github repository creation of a PyPI package.
 
 This template is opinionated, using the following:
 

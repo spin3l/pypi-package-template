@@ -1,7 +1,7 @@
 [project]
 name = "pypi-package-template"
 version = "0.1.0"
-description = "A Python PyPI project template"
+description = "A Python PyPI package template"
 authors = [{ name = "John Doe", email = "john.doe@foo.bar" }]
 requires-python = ">=3.10"
 readme = "README.md"
