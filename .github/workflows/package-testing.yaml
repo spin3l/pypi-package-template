@@ -30,4 +30,4 @@ jobs:
       run: uv python install
 
     - name: Run tests
-      uses: uv run pytest
+      run: uv run pytest
